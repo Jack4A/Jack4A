@@ -12,3 +12,7 @@ I built one API to run Codex and Claude Code locally, with streaming and tool ap
 ### [YourAI Harness](https://github.com/Jack4A/YourAI-Harness) · Rust CLI
 
 My terminal agent [edits code and runs tests](https://github.com/Jack4A/YourAI-Harness/blob/main/docs/screenshots/conversation.png). It can ask for approval before running shell commands.
+
+### [rust-genai](https://github.com/jeremychone/rust-genai) · Rust AI client
+
+My merged PRs cover [streaming timeouts](https://github.com/jeremychone/rust-genai/pull/321), [video input](https://github.com/jeremychone/rust-genai/pull/265), and [cache token reporting](https://github.com/jeremychone/rust-genai/pull/258).
