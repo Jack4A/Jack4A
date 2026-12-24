@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./jack.svg" width="880" alt="Jack — Agent SDKs · Rust · C++">
+  <img src="./jack-banner.svg" width="880" alt="Jack — Agent · Rust · C++">
 </p>
 
 I'm Jack, a C++ backend engineer working on how **coding agents** use tools and collaborate.
