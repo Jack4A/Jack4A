@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 144" width="880" height="144"
      role="img" aria-labelledby="title">
-  <title id="title">Jack (@Jack4A) — I build AI agents.</title>
+  <title id="title">Jack — Agent SDKs · Rust · C++</title>
   <defs>
     <linearGradient id="bg">
       <stop stop-color="#0e1620"/>
@@ -20,13 +20,16 @@
   <rect x="1" y="1" width="878" height="142" rx="16" fill="url(#bg)" stroke="#30434e"/>
   <rect x="406" y="0" width="470" height="144" fill="url(#dots)" mask="url(#grid)"/>
 
-  <path d="M40 31l8 8-8 8m13 0h10" fill="none" stroke="#79eacb" stroke-width="3"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="76" y="46" font-size="20" fill="#b8cad5"
-        font-family="ui-monospace, SFMono-Regular, Consolas, monospace">@Jack4A</text>
-  <text x="37" y="107" font-size="52" font-weight="700" letter-spacing="-1.6"
+  <text x="38" y="72" font-size="60" font-weight="700" letter-spacing="-2"
         font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif"
-        fill="#f4f8fb">I build <tspan fill="#79eacb">AI agents.</tspan></text>
+        fill="#f4f8fb">Jack<tspan dx="5" dy="-4" fill="#79eacb">_</tspan></text>
+  <g font-size="24" fill="#cfdee7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="41" y="113" fill="#79eacb">Agent SDKs</text>
+    <text x="203" y="113" fill="#729198">·</text>
+    <text x="235" y="113">Rust</text>
+    <text x="311" y="113" fill="#729198">·</text>
+    <text x="343" y="113">C++</text>
+  </g>
 
   <!-- A terminal delegates work to an agent, which edits code and runs checks. -->
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
